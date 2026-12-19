@@ -12,7 +12,7 @@ Built and used on real live-commerce teasers; the rules in the docs come from re
 
 | Skill | What it does | License |
 | --- | --- | --- |
-| [`short-video-forge`](skills/short-video-forge/SKILL.md) | The workflow and scripts: script → TTS narration checked by whisper → footage prep (iPhone HDR → SDR) → frame compositor (punch-in cuts, 9 transitions, box-less captions, price slam, hand-drawn circles, stamp, end card pointing at the real avatar) → procedural royalty-free music + SFX with ducking → covers in six distinct layouts → post copy. Plus DaVinci Resolve scripting notes. | MIT |
+| [`short-video-forge`](skills/short-video-forge/SKILL.md) | The workflow and scripts: script → TTS narration checked by whisper → footage prep (iPhone HDR → SDR) → frame compositor (punch-in cuts, 9 transitions, box-less captions, price slam, hand-drawn circles, stamp, end card pointing at the real avatar) → procedural royalty-free music + SFX with ducking → covers in six distinct layouts → post copy. Plus notes for talking-head (presenter) edits and DaVinci Resolve scripting. | MIT |
 | [`rea-video`](skills/rea-video/SKILL.md) | Reverse-engineer a reference video shot by shot (real / AI / 3D / template, subtitles, audio, rhythm) and plan a remake. By [JuneYaooo](https://github.com/JuneYaooo/rea-video), bundled unchanged. | Apache-2.0 |
 | [`hypit`](skills/hypit/SKILL.md) | Direct and produce videos with generated media using Hypit. By [Hypit.AI](https://github.com/hypit-ai/hypit), bundled unchanged. | Hypit license (Apache 2.0 + extra conditions, see notices) |
 

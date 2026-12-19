@@ -544,6 +544,16 @@ if __name__ == "__main__":
         sys.exit(f"short-video-forge: audio is {adur:.2f}s but END is {END:.2f}s — re-run audio.py after changing the timeline")
     if adur > END + 0.10:
         sys.exit(f"short-video-forge: audio is {adur:.2f}s but END is {END:.2f}s — re-run audio.py after changing the timeline")
+    # Loudness: one fixed gain to -14 LUFS + a peak limiter. Not loudnorm's single-pass dynamic mode, which pumps up
+    # room noise and music wherever nobody is talking (openings, end cards, no-music versions).
+    import json
+    lm = subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-i", AUDIO, "-af", "loudnorm=I=-14:TP=-1.0:print_format=json",
+                         "-f", "null", "-"], capture_output=True, text=True).stderr
+    try:
+        gain = -14.0 - float(json.loads(lm[lm.rindex("{"):lm.rindex("}") + 1])["input_i"])
+    except (ValueError, KeyError):
+        gain = 0.0                                       # silent track (-inf) or unreadable: leave the level alone
+    gain = max(-30.0, min(30.0, gain))
     os.makedirs(os.path.dirname(os.path.abspath(OUT)), exist_ok=True)
     root, ext = os.path.splitext(OUT)
     part = f"{root}.part{ext or '.mp4'}"                 # finished file appears only when the render succeeded
@@ -551,7 +561,7 @@ if __name__ == "__main__":
     ff = subprocess.Popen(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                            "-r", str(FPS), "-i", "-", "-i", AUDIO, "-map", "0:v:0", "-map", "1:a:0",
                            "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
-                           "-c:a", "aac", "-b:a", "192k", "-af", "loudnorm=I=-14:TP=-1.0:LRA=11", "-ar", "48000",
+                           "-c:a", "aac", "-b:a", "192k", "-af", f"volume={gain:.2f}dB,alimiter=limit=0.89:level=0", "-ar", "48000",
                            "-movflags", "+faststart", "-t", f"{n / FPS:.3f}", "-f", "mp4", part], stdin=subprocess.PIPE)
     ok = False
     try:

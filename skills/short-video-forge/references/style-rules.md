@@ -55,5 +55,6 @@ read as template / AI output. Instead:
 ## Delivery
 
 - Two versions per video: with synthesized music, and without (to add licensed music in-app).
-- Specs: 1080×1920, 30 fps, H.264 CRF 18, AAC 192k, −14 LUFS integrated, true peak −1 dB.
+- Specs: 1080×1920, 30 fps, H.264 CRF 18, AAC 192k, −14 LUFS integrated via one fixed gain + limiter (not
+  single-pass `loudnorm`, which pumps up silence).
 - A project README that says how to regenerate each file. People come back weeks later for "the same, but…".

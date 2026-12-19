@@ -70,6 +70,8 @@ designed for it); scale down afterwards if needed.
 
 ## Other routes
 
+- **Talking-head / presenter footage** (original voice, cut by transcript, or delivered untouched):
+  `references/talking-head.md`.
 - **DaVinci Resolve** (when the user wants an editable project, color grading with LUTs, or Fusion titles):
   `references/davinci-resolve.md` — what the scripting API can and cannot do, and the traps.
 - **Generated media** (no footage): `hypit` skill, or an image model for stills fed into the same timeline as photo
@@ -91,3 +93,4 @@ designed for it); scale down afterwards if needed.
 | `references/style-rules.md` | caption / UI / pacing rules learned from real posts |
 | `references/covers-and-copy.md` | covers, captions, what not to write |
 | `references/davinci-resolve.md` | Resolve scripting API notes |
+| `references/talking-head.md` | presenter videos: transcript cut lists, hidden jump cuts, voice chain, loudness |

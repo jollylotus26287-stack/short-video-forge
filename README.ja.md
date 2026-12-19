@@ -12,7 +12,7 @@ Python で合成して ffmpeg に渡すので、予告動画を何本も作る�
 
 | Skill | 内容 | ライセンス |
 | --- | --- | --- |
-| [`short-video-forge`](skills/short-video-forge/SKILL.md) | 一連のワークフローとスクリプト：台本 → TTS ナレーション（whisper で読み間違いを確認）→ 素材の下準備（iPhone の HDR を SDR に）→ フレーム合成（カットのパンチイン、9 種類のトランジション、座布団なしのテロップ、価格のドン、手書きの丸、スタンプ、実際のアイコン位置を指すエンドカード）→ 自動生成の著作権フリー BGM と効果音・ナレーションに合わせたダッキング → 6 種類の異なるレイアウトのサムネイル → 投稿文。DaVinci Resolve のスクリプト API メモ付き。 | MIT |
+| [`short-video-forge`](skills/short-video-forge/SKILL.md) | 一連のワークフローとスクリプト：台本 → TTS ナレーション（whisper で読み間違いを確認）→ 素材の下準備（iPhone の HDR を SDR に）→ フレーム合成（カットのパンチイン、9 種類のトランジション、座布団なしのテロップ、価格のドン、手書きの丸、スタンプ、実際のアイコン位置を指すエンドカード）→ 自動生成の著作権フリー BGM と効果音・ナレーションに合わせたダッキング → 6 種類の異なるレイアウトのサムネイル → 投稿文。トーク動画（口播）の編集メモと DaVinci Resolve のスクリプト API メモ付き。 | MIT |
 | [`rea-video`](skills/rea-video/SKILL.md) | 参考動画をカットごとに分解（実写 / AI / 3D / テンプレ、字幕、音、リズム）し、再現プランを出す。作者 [JuneYaooo](https://github.com/JuneYaooo/rea-video)、無改変で同梱。 | Apache-2.0 |
 | [`hypit`](skills/hypit/SKILL.md) | Hypit で生成素材を使って動画を演出・制作する。作者 [Hypit.AI](https://github.com/hypit-ai/hypit)、無改変で同梱。 | Hypit ライセンス（Apache 2.0 ＋追加条件。第三者通知を参照） |
 

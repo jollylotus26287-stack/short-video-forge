@@ -11,7 +11,7 @@
 
 | Skill | 做什么 | 许可证 |
 | --- | --- | --- |
-| [`short-video-forge`](skills/short-video-forge/SKILL.md) | 整套流程和脚本：写台本 → TTS 配音并用 whisper 核对 → 素材预处理（iPhone HDR 转 SDR）→ 逐帧合成（切镜冲击缩放、9 种转场、无底色字幕、价格砸字、手画圈、印章、指向平台真实头像的结尾板）→ 程序生成的免版权配乐和音效、人声侧链压低 → 六种不同版式的封面 → 视频简介。另附达芬奇（DaVinci Resolve）脚本接口笔记。 | MIT |
+| [`short-video-forge`](skills/short-video-forge/SKILL.md) | 整套流程和脚本：写台本 → TTS 配音并用 whisper 核对 → 素材预处理（iPhone HDR 转 SDR）→ 逐帧合成（切镜冲击缩放、9 种转场、无底色字幕、价格砸字、手画圈、印章、指向平台真实头像的结尾板）→ 程序生成的免版权配乐和音效、人声侧链压低 → 六种不同版式的封面 → 视频简介。另附口播视频剪辑笔记和达芬奇（DaVinci Resolve）脚本接口笔记。 | MIT |
 | [`rea-video`](skills/rea-video/SKILL.md) | 逐镜头拆解参考视频（实拍 / AI / 3D / 模板、字幕、音频、节奏），给出复刻方案。作者 [JuneYaooo](https://github.com/JuneYaooo/rea-video)，原样收录。 | Apache-2.0 |
 | [`hypit`](skills/hypit/SKILL.md) | 用 Hypit 以生成式素材导演、制作视频。作者 [Hypit.AI](https://github.com/hypit-ai/hypit)，原样收录。 | Hypit 许可证（Apache 2.0 加附加条件，见第三方声明） |
 
