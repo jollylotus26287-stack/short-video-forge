@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+skills/short-video-forge/examples/*/out/
+skills/short-video-forge/examples/*/clips/
+skills/short-video-forge/examples/*/voice.wav
+skills/short-video-forge/examples/*/voice.aiff
+skills/short-video-forge/.venv/
+.claude/
+.env
+.vscode/
+.idea/
